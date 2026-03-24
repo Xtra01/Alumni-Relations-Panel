@@ -1,0 +1,5 @@
+{
+  "name": "Koç University Alumni Relations Panel",
+  "description": "Production-grade alumni data management and filtering interface with advanced query builder and streaming export.",
+  "requestFramePermissions": []
+}

@@ -1,0 +1,9 @@
+CREATE INDEX IF NOT EXISTS idx_graduation_year ON alumni(graduation_year);
+CREATE INDEX IF NOT EXISTS idx_department ON alumni(department);
+CREATE INDEX IF NOT EXISTS idx_faculty ON alumni(faculty);
+CREATE INDEX IF NOT EXISTS idx_city ON alumni(city);
+CREATE INDEX IF NOT EXISTS idx_country ON alumni(career_country);
+CREATE INDEX IF NOT EXISTS idx_last_donation_date ON alumni(last_donation_date);
+CREATE INDEX IF NOT EXISTS idx_total_donation_amount ON alumni(total_donation_amount);
+CREATE INDEX IF NOT EXISTS idx_engagement_score ON alumni(engagement_score);
+CREATE INDEX IF NOT EXISTS idx_career_sector ON alumni(career_sector);
