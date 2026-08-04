@@ -6,3 +6,10 @@ coverage/
 *.log
 .env*
 !.env.example
+
+# Generated SQLite seed database (recreate with: npm run seed)
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
